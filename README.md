@@ -1,168 +1,60 @@
-# Hello, I'm Chethan M 👋
+# Hi, I'm Chethan M 👋
 
-Backend Engineer passionate about building scalable fintech systems, high-performance APIs, and distributed backend platforms.
+**Senior Backend Developer** building secure, high-performance FinTech platforms with **Golang** and **Node.js**.
 
-📍 Bengaluru, Karnataka, India  
-
----
+📍 Bengaluru, India
 
 ## 🚀 About Me
 
-I’m a Senior Backend Engineer with 4+ years of experience designing and building scalable fintech applications using Golang, Node.js, PostgreSQL, MongoDB, and Redis.
+I have 4+ years of experience building low-latency backend systems for trading, IPO, mutual fund, EDIS and securities pledge platforms. These systems process **50,000+ daily financial transactions** and **1M+ API requests a day** with **sub-50ms latency** and **99.9% uptime**.
 
-I specialize in:
-- High-throughput backend systems
-- Distributed microservices
-- Real-time trading & investment platforms
-- Performance optimization
-- Secure financial transaction processing
-
-Currently working on trading, IPO, EDIS, mutual fund, and securities processing platforms handling **50,000+ daily transactions** with **99.9% uptime**.
-
----
+I lead system design and architectural decisions, mentor junior developers, drive code reviews and work directly with clients to turn business and regulatory requirements into reliable software.
 
 ## 🛠️ Tech Stack
 
-### Languages
-- Golang
-- TypeScript
-- JavaScript
-- Node.js
-- SQL
+- **Languages:** Golang, TypeScript, JavaScript, Python, SQL
+- **Backend:** Node.js, Express.js, Go Fiber, FastAPI, REST APIs, gRPC, WebSockets
+- **Databases & Caching:** PostgreSQL, MongoDB, Redis (caching, Pub/Sub)
+- **Architecture:** Microservices, Event-driven systems, System design, Concurrency (goroutines, worker threads)
+- **Security:** JWT, AES/RSA encryption, JWS/JOSE, RBAC, Audit trails
+- **Cloud & Tools:** AWS, Linux, CI/CD (GitHub Actions), Git, Postman
 
-### Backend Engineering
-- RESTful APIs
-- Microservices
-- Distributed Systems
-- Concurrent Processing
-- Worker Threads
-- System Design
-- Event-Driven Architecture
-- Performance Optimization
+## 💼 Experience
 
-### Frameworks & Tools
-- Go Fiber
-- Express.js
-- gRPC
-- WebSocket
-- Docker
-- AWS
-- GitHub Actions
-- Linux
-- Git
-- Jira
-- Postman
+### Senior Backend Developer · Mindorigin Technologies Pvt. Ltd.
+*Dec 2022 – Present · Bengaluru*
 
-### Databases & Caching
-- PostgreSQL
-- MongoDB
-- Redis
+- Architected IPO, Mutual Fund, EDIS and trading systems processing 50,000+ daily transactions with 100% regulatory audit compliance
+- Engineered Golang, Node.js and Python (FastAPI) microservices serving 1M+ API requests/day with sub-50ms latency
+- Developed 150+ secure REST APIs with unit test coverage and full audit trails
+- Reduced database load by 80% with Redis caching and Pub/Sub
+- Integrated NSE, BSE STAR, BillDesk and UPI mandates over encrypted channels
+- Led system design, mentored junior developers and drove code reviews
 
-### Security
-- JWT Authentication
-- AES/RSA Encryption
-- JWS/JOSE
-- Secure Callback Systems
-- Audit Trails
+### Software Developer Intern · ZapCom Group Inc
+*Jun 2022 – Nov 2022 · Bengaluru*
 
----
+- Built and enhanced responsive web application features using React.js
 
-## 💼 Professional Experience
+## 🏗️ Key Systems Built
 
-## Senior Backend Engineer  
-### Mindorigin Technologies Private Limited  
-**Jan 2022 – Present**
-
-Working on scalable fintech trading and investment platforms.
-
-### Key Contributions
-- Built scalable Golang and Node.js microservices serving **1M+ API requests/day**
-- Architected trading, IPO, mutual fund, and EDIS systems processing **50,000+ daily transactions**
-- Designed real-time distributed systems supporting **1,000+ concurrent users**
-- Developed **150+ secure APIs** with validation, rate limiting, and audit logging
-- Improved database performance by **70%**
-- Reduced database load by **80%** using Redis caching & Pub/Sub
-- Implemented asynchronous worker-thread and goroutine-based processing systems
-- Achieved **sub-50ms API latency** and **99.9% uptime**
-
----
-
-## 🏗️ Major Systems Delivered
-
-### Trading Middleware
-- Real-time trading analytics platform
-- Options strategy calculations
-- Portfolio & watchlist analytics
-- Async worker-thread processing
-
-### EDIS Response Processing System
-- Secure EDIS callback processing
-- AES encryption & JWT validation
-- Real-time holdings updates using gRPC
-- 5,000+ daily EDIS transactions
-
-### Securities Pledge Management Platform
-- Automated pledge/unpledge workflows
-- NAV-based collateral calculations
-- Margin validation systems
-- Audit & settlement tracking
-
-### IPO Trading System
-- IPO order lifecycle workflows
-- NSE/BSE integrations
-- Queue-based rate-limited processing
-- High-throughput request handling
-
-### Mutual Fund Platform
-- SIP workflows & NAV caching
-- XIRR analytics
-- UPI mandate integrations
-- Background schedulers for order processing
-
----
-
-## 📊 Key Achievements
-
-- Processed **50,000+ financial transactions daily**
-- Achieved **99.9% uptime** during critical market hours
-- Reduced heavy computation time by **5x**
-- Maintained **sub-second EDIS processing**
-- Delivered **100% regulatory audit compliance**
-
----
+- **Trading Middleware** (Node.js, TypeScript, Redis, MongoDB): real-time market data, options strategy and risk analytics; cut multi-leg computation from **5s to 200ms**
+- **EDIS Response Processing** (Node.js, TypeScript, gRPC): **5,000+ daily transactions** at 99.9% success rate, secured with AES and JWT
+- **Securities Pledge Management** (Golang): automated pledge/unpledge with NAV-based collateral and margin checks; **90% less manual processing**
+- **IPO Trading System** (Golang): order lifecycle on BSE STAR APIs with rate-limited queue processing (100 req/sec)
+- **Mutual Fund Platform** (Golang): orders, SIP, NAV caching, XIRR analytics and UPI mandates
+- **Karnataka Government Platforms**: workflow automation, RBAC, approval workflows and AWS S3 integration
 
 ## 🌱 Currently Learning
-- Python
-- Advanced System Design
-- Cloud-Native Architectures
-- Distributed Messaging Systems
 
----
+Advanced system design · Cloud-native architecture · Distributed messaging
 
 ## 🎓 Education
 
-### Bachelor of Engineering in Mechanical Engineering  
-Visvesvaraya Technological University — 2021
+**B.E., Mechanical Engineering** · Visvesvaraya Technological University (2021)
 
-### Diploma in Mechanical Engineering  
-Board of Technical Education Karnataka — 2018
+## 📫 Connect
 
----
+[LinkedIn](https://www.linkedin.com/in/chethan-m727/) · [Email](mailto:mchethan727@gmail.com)
 
-## 🏆 Additional Information
-
-- Languages: English, Kannada
-- Sports: State-level Netball Player
-
----
-
-## 📫 Connect With Me
-
-- GitHub: https://github.com/CHETHAN-m-727
-- LinkedIn: https://www.linkedin.com/in/chethan-m-92654b206
-- Instagram: https://www.instagram.com/chethan_m__/
-- Email: mchethan52@gmail.com
-
----
-
-⭐ Feel free to explore my repositories and connect with me for collaborations, backend engineering discussions, or fintech system development.
+🏐 Outside work: state-level netball player
